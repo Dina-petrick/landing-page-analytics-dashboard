@@ -1,0 +1,247 @@
+{
+    "status": true,
+    "message": "Comprehensive analytics retrieved successfully",
+    "data": {
+      "timeRange": {
+        "startDate": "2025-10-04T00:00:00Z",
+        "endDate": "2025-11-03T23:59:59Z",
+        "days": 30
+      },
+      "overview": {
+        "traffic": {
+          "totalEvents": 1250,
+          "uniqueUsers": 450,
+          "totalSessions": 520,
+          "avgSessionsPerUser": 1.16,
+          "newUsers": 158,
+          "returningUsers": 292
+        },
+        "engagement": {
+          "avgTimeOnPage": 25.6,
+          "avgActiveTime": 18.2,
+          "avgScrollDepth": 68.2,
+          "bounceRate": 32.5,
+          "pagesPerSession": 2.4
+        },
+        "conversions": {
+          "totalConversions": 45,
+          "conversionRate": 10.0,
+          "totalConversionValue": 22500.0,
+          "avgConversionValue": 500.0,
+          "valuePerUser": 50.0
+        },
+        "frustration": {
+          "totalRageClicks": 12,
+          "totalDeadClicks": 8,
+          "totalErrorClicks": 5,
+          "exitIntentCount": 45,
+          "frustrationScore": 25
+        }
+      },
+      "heatmapAnalytics": {
+        "clicks": {
+          "hotspots": [
+            {
+              "x": 305,
+              "y": 450,
+              "intensity": 95,
+              "clickCount": 32,
+              "elements": [
+                {"element": "div.container > a.cta-button#main-cta", "count": 28},
+                {"element": "button.get-started", "count": 4}
+              ]
+            },
+            {
+              "x": 200,
+              "y": 150,
+              "intensity": 85,
+              "clickCount": 28,
+              "elements": [
+                {"element": "nav.main-nav > a.home", "count": 20},
+                {"element": "div.logo", "count": 8}
+              ]
+            }
+          ],
+          "dead_zones": [
+            {"x": 100, "y": 600, "potentialScore": 75},
+            {"x": 1200, "y": 100, "potentialScore": 60}
+          ],
+          "click_density": [
+            {"x": 250, "y": 400, "density": 85, "clickCount": 25},
+            {"x": 150, "y": 200, "density": 72, "clickCount": 18}
+          ],
+          "totalClickAreas": 8
+        },
+        "movement": {
+          "paths": [
+            [
+              {"x": 200, "y": 100, "t": 1000},
+              {"x": 400, "y": 120, "t": 2000},
+              {"x": 305, "y": 450, "t": 3500}
+            ]
+          ],
+          "common_routes": [
+            {
+              "start": {"x": 200, "y": 100},
+              "end": {"x": 400, "y": 120},
+              "usageCount": 15,
+              "strength": 85
+            }
+          ],
+          "movement_density": [
+            {"x": 300, "y": 250, "density": 65, "moveCount": 45}
+          ],
+          "totalPaths": 12
+        },
+        "scroll": {
+          "scroll_depth_distribution": [
+            {"scrollRange": "0-100", "userCount": 45, "percentage": 10.0},
+            {"scrollRange": "100-200", "userCount": 85, "percentage": 18.9},
+            {"scrollRange": "200-300", "userCount": 120, "percentage": 26.7}
+          ],
+          "common_breakpoints": [
+            {"scrollY": 250, "avgPauseDuration": 2500, "occurrenceCount": 12},
+            {"scrollY": 450, "avgPauseDuration": 1800, "occurrenceCount": 8}
+          ],
+          "scroll_velocity": 150.5,
+          "maxScrollDepth": 3800
+        },
+        "attention_zones": [
+          {
+            "x": 305,
+            "y": 450,
+            "attentionScore": 95,
+            "type": "interaction_hotspot",
+            "elements": [
+              {"element": "div.container > a.cta-button#main-cta", "count": 28}
+            ]
+          }
+        ],
+        "total_clicks": 320,
+        "total_movements": 450,
+        "most_clicked_element": {
+          "element": "div.container > a.cta-button#main-cta",
+          "clickCount": 28,
+          "percentage": 8.8
+        }
+      },
+      "performance": {
+        "coreWebVitals": {
+          "lcp": {
+            "value": 1.8,
+            "grade": "GOOD",
+            "distribution": {
+              "good": 78.5,
+              "needsImprovement": 15.2,
+              "poor": 6.3
+            }
+          },
+          "cls": {
+            "value": 0.02,
+            "grade": "GOOD",
+            "distribution": {
+              "good": 92.3,
+              "needsImprovement": 6.1,
+              "poor": 1.6
+            }
+          },
+          "inp": {
+            "value": 0.08,
+            "grade": "GOOD",
+            "distribution": {
+              "good": 85.7,
+              "needsImprovement": 10.8,
+              "poor": 3.5
+            }
+          }
+        },
+        "navigation": {
+          "avgPageLoad": 1.2,
+          "avgTtfb": 0.3,
+          "grade": "GOOD"
+        }
+      },
+      "breakdowns": {
+        "byEventType": [
+          {"EventType": "page_view", "count": 850, "uniqueUsers": 450},
+          {"EventType": "click", "count": 320, "uniqueUsers": 280},
+          {"EventType": "exit_intent", "count": 45, "uniqueUsers": 45},
+          {"EventType": "form_submit", "count": 35, "uniqueUsers": 35}
+        ],
+        "byChannel": [
+          {
+            "SourceChannel": "paid_search",
+            "count": 450,
+            "uniqueUsers": 180,
+            "conversions": 25
+          },
+          {
+            "SourceChannel": "organic", 
+            "count": 380,
+            "uniqueUsers": 150,
+            "conversions": 12
+          }
+        ],
+        "byDevice": [
+          {
+            "DeviceType": "desktop",
+            "count": 680,
+            "avgTimeOnPage": 32.5,
+            "avgScrollDepth": 75.2
+          },
+          {
+            "DeviceType": "mobile",
+            "count": 520, 
+            "avgTimeOnPage": 16.8,
+            "avgScrollDepth": 58.3
+          }
+        ],
+        "byCountry": [
+          {"CountryCode": "US", "count": 450, "uniqueUsers": 180},
+          {"CountryCode": "IN", "count": 280, "uniqueUsers": 120},
+          {"CountryCode": "GB", "count": 150, "uniqueUsers": 60}
+        ]
+      },
+      "recentActivity": {
+        "events": [
+          {
+            "EventId": "e3b0c442-98fc-11eb-a8b3-0242ac130003",
+            "Timestamp": "2025-11-03T08:37:40.247Z",
+            "EventType": "exit_intent",
+            "UserId": "usr_A9B4C8",
+            "PageId": "homepage_v3",
+            "TimeOnPageSec": 13,
+            "MaxScrollPercent": 8.3,
+            "SourceChannel": "paid_search",
+            "ConversionValue": 0.0
+          }
+        ],
+        "activeUsersLastHour": 23,
+        "conversionsToday": 5
+      },
+      "insights": [
+        {
+          "type": "performance",
+          "severity": "success",
+          "title": "Excellent Core Web Vitals",
+          "description": "All Core Web Vitals are in the GOOD range. Maintain current performance levels.",
+          "impact": "LOW"
+        },
+        {
+          "type": "conversion", 
+          "severity": "success",
+          "title": "Strong Conversion Performance",
+          "description": "10.0% conversion rate is above industry average. Continue optimizing the user journey.",
+          "impact": "HIGH"
+        },
+        {
+          "type": "heatmap",
+          "severity": "info", 
+          "title": "High Element Engagement",
+          "description": "Element 'div.container > a.cta-button#main-cta' receives 8.8% of all clicks. Consider A/B testing for optimization.",
+          "impact": "MEDIUM"
+        }
+      ]
+    }
+  }
+   
